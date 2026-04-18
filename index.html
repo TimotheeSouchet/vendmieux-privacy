@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VendMieux – Politique de confidentialité</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { border-bottom: 2px solid #09b1ba; padding-bottom: 10px; }
+    h2 { color: #09b1ba; margin-top: 32px; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+    .lang-switch { text-align: right; font-size: 0.9em; }
+    .meta { color: #666; font-size: 0.9em; }
+    ul li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="en.html">English version</a></div>
+
+<h1>Politique de confidentialité — VendMieux</h1>
+<p class="meta">Dernière mise à jour : 18 avril 2026</p>
+
+<p>VendMieux est une extension de navigateur gratuite qui analyse les prix du marché Vinted pour aider les acheteurs et revendeurs à prendre de meilleures décisions. Cette politique décrit quelles données sont traitées, comment, et dans quel but.</p>
+
+<h2>1. Principe général</h2>
+<p>VendMieux <strong>ne collecte aucune donnée personnelle</strong>. L'extension ne demande pas de création de compte, ne stocke pas d'identifiant utilisateur, et ne trace pas votre activité individuelle.</p>
+
+<h2>2. Données traitées localement</h2>
+<p>Les données suivantes restent sur votre appareil, dans le stockage local du navigateur (<code>chrome.storage.local</code>), et ne sont jamais transmises :</p>
+<ul>
+  <li>Vos préférences (langue, mode sombre)</li>
+  <li>La dernière analyse affichée dans le popup</li>
+</ul>
+<p>Vous pouvez supprimer ces données à tout moment en désinstallant l'extension ou en effaçant les données du site dans les paramètres de Chrome.</p>
+
+<h2>3. Appels au serveur VendMieux</h2>
+<p>Pour certaines fonctionnalités, l'extension communique avec notre serveur hébergé sur Railway (<code>vendmieux-backend-production.up.railway.app</code>). Seules les données suivantes sont envoyées :</p>
+<ul>
+  <li><strong>Classification IA</strong> : le mot-clé de recherche que vous tapez sur Vinted (ex. « nike air max »), pour permettre à une IA de deviner la catégorie dominante.</li>
+  <li><strong>Détection d'articles rares</strong> : le titre de l'article consulté, pour détecter les modèles collector/édition limitée.</li>
+  <li><strong>Statistiques de tendances (anonymes)</strong> : mot-clé + prix médian + volume d'annonces. Aucun identifiant utilisateur n'est attaché.</li>
+</ul>
+<p>Ces requêtes ne contiennent <strong>aucun identifiant personnel</strong>, aucun email, aucun cookie. Le serveur traite la requête en temps réel et ne conserve pas de lien avec votre personne.</p>
+
+<h2>4. Sous-traitants</h2>
+<p>Les requêtes de classification IA et de détection collector sont transmises à <strong>Groq Inc.</strong> (fournisseur d'inférence LLM), qui exécute le modèle d'IA. Groq ne reçoit que le mot-clé ou le titre, aucune donnée permettant de vous identifier.</p>
+
+<h2>5. Hébergement</h2>
+<p>Le serveur backend de VendMieux est hébergé sur <strong>Railway.app</strong> (USA). Les statistiques agrégées de tendances peuvent être conservées pour améliorer le service.</p>
+
+<h2>6. Cookies et tracking</h2>
+<p>VendMieux n'utilise <strong>aucun cookie</strong>, aucun outil d'analytics tiers (Google Analytics, Mixpanel, etc.), aucun pixel de suivi, et n'affiche aucune publicité.</p>
+
+<h2>7. Données de Vinted</h2>
+<p>L'extension lit les pages Vinted que vous consultez <strong>dans votre navigateur uniquement</strong>, pour calculer les statistiques de prix affichées. Ces données ne quittent pas votre appareil, à l'exception du mot-clé de recherche transmis pour la classification IA (voir section 3).</p>
+
+<h2>8. Vos droits</h2>
+<p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression. Étant donné qu'aucune donnée personnelle n'est collectée, ces droits sont automatiquement respectés par conception.</p>
+
+<h2>9. Contact</h2>
+<p>Pour toute question : <a href="mailto:timothee.souchet@gmail.com">timothee.souchet@gmail.com</a></p>
+
+<h2>10. Modifications</h2>
+<p>Cette politique peut être mise à jour. Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour.</p>
+
+</body>
+</html>
